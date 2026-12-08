@@ -1,1 +1,2 @@
-# LAB5_1150080068_TranMinhNhat
+# LAB14_1150080068_TranMinhNhat
+# HÀM BĂM – CHỨNG CHỈ SỐ – BCRYPT
